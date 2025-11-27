@@ -1,5 +1,8 @@
 Hello, this is an example file.Here we can write text
 This is a change done in feature-branch.
+<<<<<<< HEAD
 This is a change done in main branch.
 This is a change done in main branch.
 
+=======
+>>>>>>> feature-branch
